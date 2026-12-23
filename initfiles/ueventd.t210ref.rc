@@ -87,6 +87,7 @@
 /dev/quadd_auth	0660	system	system
 /sys/devices/virtual/input/input*	enabled	0660	system	system
 /dev/hidraw*    0666    system  system
+/dev/hidg*      0666    system  system
 /dev/ozwpan     0666    system  system
 /dev/input/event*       0660    system  input
 /dev/gps	0664	system	system
@@ -183,6 +184,7 @@
 #common sensors files
 /sys/bus/iio/devices/iio:device* buffer/enable 0660 system system
 /sys/bus/iio/devices/iio:device* buffer/length 0660 system system
+/sys/bus/iio/devices/iio:device* trigger/current_trigger 0660 system system
 /sys/bus/iio/devices/iio:device* sampling_frequency 0660 system system
 /sys/bus/iio/devices/iio:device* scan_elements/in_timestamp_en 0660 system system
 /sys/bus/iio/devices/iio:device* scan_elements/in_timestamp_type 0660 system system
